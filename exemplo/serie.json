@@ -1,0 +1,222 @@
+{
+  "modelo": "classificador-churn v2.3 (fictício)",
+  "simulado": true,
+  "limiares": {
+    "acuraciaMin": 0.85,
+    "latenciaMaxMs": 300,
+    "psiMax": 0.2,
+    "taxaErroMax": 0.05
+  },
+  "pontos": [
+    {
+      "dia": "2026-11-16",
+      "acuracia": 0.9141,
+      "latenciaMs": 174.6,
+      "psi": 0.064,
+      "taxaErro": 0.0241
+    },
+    {
+      "dia": "2026-11-17",
+      "acuracia": 0.9194,
+      "latenciaMs": 180.5,
+      "psi": 0.0456,
+      "taxaErro": 0.0194
+    },
+    {
+      "dia": "2026-11-18",
+      "acuracia": 0.9153,
+      "latenciaMs": 190.5,
+      "psi": 0.0653,
+      "taxaErro": 0.0184
+    },
+    {
+      "dia": "2026-11-19",
+      "acuracia": 0.9133,
+      "latenciaMs": 181.1,
+      "psi": 0.0579,
+      "taxaErro": 0.0229
+    },
+    {
+      "dia": "2026-11-20",
+      "acuracia": 0.9192,
+      "latenciaMs": 193.5,
+      "psi": 0.0725,
+      "taxaErro": 0.0175
+    },
+    {
+      "dia": "2026-11-21",
+      "acuracia": 0.9054,
+      "latenciaMs": 175.6,
+      "psi": 0.0729,
+      "taxaErro": 0.0192
+    },
+    {
+      "dia": "2026-11-22",
+      "acuracia": 0.911,
+      "latenciaMs": 188.4,
+      "psi": 0.0787,
+      "taxaErro": 0.0241
+    },
+    {
+      "dia": "2026-11-23",
+      "acuracia": 0.9072,
+      "latenciaMs": 172.3,
+      "psi": 0.0787,
+      "taxaErro": 0.0212
+    },
+    {
+      "dia": "2026-11-24",
+      "acuracia": 0.917,
+      "latenciaMs": 183,
+      "psi": 0.059,
+      "taxaErro": 0.0249
+    },
+    {
+      "dia": "2026-11-25",
+      "acuracia": 0.9075,
+      "latenciaMs": 173.9,
+      "psi": 0.0762,
+      "taxaErro": 0.0249
+    },
+    {
+      "dia": "2026-11-26",
+      "acuracia": 0.9051,
+      "latenciaMs": 186.2,
+      "psi": 0.0733,
+      "taxaErro": 0.018
+    },
+    {
+      "dia": "2026-11-27",
+      "acuracia": 0.916,
+      "latenciaMs": 199.8,
+      "psi": 0.0481,
+      "taxaErro": 0.0228
+    },
+    {
+      "dia": "2026-11-28",
+      "acuracia": 0.9132,
+      "latenciaMs": 186.2,
+      "psi": 0.0617,
+      "taxaErro": 0.0187
+    },
+    {
+      "dia": "2026-11-29",
+      "acuracia": 0.9165,
+      "latenciaMs": 195.5,
+      "psi": 0.0557,
+      "taxaErro": 0.0194
+    },
+    {
+      "dia": "2026-11-30",
+      "acuracia": 0.9115,
+      "latenciaMs": 199.5,
+      "psi": 0.0547,
+      "taxaErro": 0.0181
+    },
+    {
+      "dia": "2026-12-01",
+      "acuracia": 0.9067,
+      "latenciaMs": 173.6,
+      "psi": 0.0749,
+      "taxaErro": 0.0185
+    },
+    {
+      "dia": "2026-12-02",
+      "acuracia": 0.908,
+      "latenciaMs": 196.2,
+      "psi": 0.0603,
+      "taxaErro": 0.0178
+    },
+    {
+      "dia": "2026-12-03",
+      "acuracia": 0.9064,
+      "latenciaMs": 198.9,
+      "psi": 0.0485,
+      "taxaErro": 0.0179
+    },
+    {
+      "dia": "2026-12-04",
+      "acuracia": 0.9048,
+      "latenciaMs": 210.5,
+      "psi": 0.0937,
+      "taxaErro": 0.0239
+    },
+    {
+      "dia": "2026-12-05",
+      "acuracia": 0.8906,
+      "latenciaMs": 211.7,
+      "psi": 0.1054,
+      "taxaErro": 0.0283
+    },
+    {
+      "dia": "2026-12-06",
+      "acuracia": 0.8883,
+      "latenciaMs": 214.8,
+      "psi": 0.1392,
+      "taxaErro": 0.0296
+    },
+    {
+      "dia": "2026-12-07",
+      "acuracia": 0.8728,
+      "latenciaMs": 248.3,
+      "psi": 0.132,
+      "taxaErro": 0.0405
+    },
+    {
+      "dia": "2026-12-08",
+      "acuracia": 0.8648,
+      "latenciaMs": 248.7,
+      "psi": 0.174,
+      "taxaErro": 0.0397
+    },
+    {
+      "dia": "2026-12-09",
+      "acuracia": 0.8651,
+      "latenciaMs": 267.6,
+      "psi": 0.1974,
+      "taxaErro": 0.0481
+    },
+    {
+      "dia": "2026-12-10",
+      "acuracia": 0.8566,
+      "latenciaMs": 274.5,
+      "psi": 0.2205,
+      "taxaErro": 0.0455
+    },
+    {
+      "dia": "2026-12-11",
+      "acuracia": 0.8518,
+      "latenciaMs": 282.4,
+      "psi": 0.2368,
+      "taxaErro": 0.0504
+    },
+    {
+      "dia": "2026-12-12",
+      "acuracia": 0.8341,
+      "latenciaMs": 294.6,
+      "psi": 0.2465,
+      "taxaErro": 0.0524
+    },
+    {
+      "dia": "2026-12-13",
+      "acuracia": 0.8258,
+      "latenciaMs": 322.1,
+      "psi": 0.2811,
+      "taxaErro": 0.0595
+    },
+    {
+      "dia": "2026-12-14",
+      "acuracia": 0.8325,
+      "latenciaMs": 334.5,
+      "psi": 0.3058,
+      "taxaErro": 0.066
+    },
+    {
+      "dia": "2026-12-15",
+      "acuracia": 0.8162,
+      "latenciaMs": 330.9,
+      "psi": 0.3012,
+      "taxaErro": 0.0713
+    }
+  ]
+}
