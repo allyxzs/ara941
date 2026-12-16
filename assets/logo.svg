@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="18" y="34" width="204" height="150" rx="16" fill="#2b3338"/>
+  <rect x="34" y="50" width="172" height="104" rx="8" fill="#0b1512"/>
+  <g stroke="#143026" stroke-width="1">
+    <path d="M62 50v104M90 50v104M118 50v104M146 50v104M174 50v104"/>
+    <path d="M34 76h172M34 102h172M34 128h172"/>
+  </g>
+  <line x1="34" y1="128" x2="206" y2="128" stroke="#ff5252" stroke-width="2" stroke-dasharray="6 4"/>
+  <polyline fill="none" stroke="#39ff88" stroke-width="5" stroke-linejoin="round"
+    points="40,84 72,78 104,86 132,80 156,96 180,118 200,140"/>
+  <circle cx="200" cy="140" r="7" fill="#ff5252"/>
+  <circle cx="52" cy="168" r="6" fill="#ff5252"/>
+  <rect x="70" y="162" width="70" height="12" rx="6" fill="#171d20"/>
+  <path d="M96 184h48l10 24H86z" fill="#2b3338"/>
+  <rect x="66" y="208" width="108" height="10" rx="5" fill="#171d20"/>
+  <text x="120" y="30" text-anchor="middle" font-family="monospace" font-size="19" fill="#7fb89b">ARA 941</text>
+</svg>
